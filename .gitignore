@@ -59,3 +59,13 @@ secrets.json
 # OS
 .DS_Store
 Thumbs.db
+
+# Add DB related files
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+*.logs
+logs/

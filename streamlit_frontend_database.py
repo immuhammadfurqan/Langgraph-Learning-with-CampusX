@@ -80,7 +80,14 @@ if user_input:
     with st.chat_message('user'):
         st.text(user_input)
 
-    CONFIG = {'configurable': {'thread_id': st.session_state['thread_id']}}
+    CONFIG = {'configurable': {'thread_id': st.session_state['thread_id']},
+              "metadata": {
+                    "source": "streamlit_frontend",
+                    "user_id": "user_12345",
+                    "session_id": str(st.session_state['thread_id'])
+              },
+              "run_name": "streamlit_chat_run",
+              }
 
      # first add the message to message_history
     with st.chat_message("assistant"):
